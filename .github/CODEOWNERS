@@ -1,6 +1,6 @@
 # Last match in file takes precedence.
 
-* @ProjectOmu/senior-maintainers @ProjectOmu/community-heads
+* @ProjectOmu/senior-maintainers
 /RobustToolbox/ @ProjectOmu/senior-maintainers @ProjectOmu/community-heads @NotActuallyMarty
 /.github/workflows/ @ProjectOmu/senior-maintainers @CerberusWolfie @NotActuallyMarty
 /Resources/ @ProjectOmu/yaml-maintainers @ProjectOmu/maintainers
